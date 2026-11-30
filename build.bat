@@ -1,6 +1,6 @@
 @echo off
 setlocal
-title Build ModlistRescue.exe
+title Build SSEGameVersionModifier.exe
 cd /d "%~dp0"
 
 rem Uses the C# compiler that is built into every Windows 10/11 PC (.NET Framework 4.x)
@@ -12,15 +12,15 @@ if not exist "%FW%\csc.exe" (
     exit /b 1
 )
 
-"%FW%\csc.exe" /nologo /target:exe /optimize+ /out:ModlistRescue.exe /win32icon:techforge.ico /codepage:65001 ^
+"%FW%\csc.exe" /nologo /target:exe /optimize+ /out:SSEGameVersionModifier.exe /win32icon:techforge.ico /codepage:65001 ^
   /r:System.dll /r:System.Core.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll ^
-  ModlistRescue.cs
+  SSEGameVersionModifier.cs
 
 if errorlevel 1 (
     echo.
     echo BUILD FAILED - see errors above.
 ) else (
     echo.
-    echo Built ModlistRescue.exe successfully.
+    echo Built SSEGameVersionModifier.exe successfully.
 )
 pause
