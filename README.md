@@ -1,9 +1,9 @@
-# Tech-Forge's SSE Game Version Modifier (Previously Modlist Rescue)
+# Tech-Forge's SSE Game Version Modifier
 
 **One-click Skyrim Special Edition version downgrader / upgrader for modders.**
 
 A Steam update changes your Skyrim SE version and suddenly SKSE and half your modlist stop
-loading. **Modlist Rescue** puts Skyrim back on the exact version your mods need —
+loading. **SSE Game Version Modifier** puts Skyrim back on the exact version your mods need —
 automatically. Pick a version, confirm, and it finds Steam and your Skyrim install,
 downloads the correct game files straight from Steam with SteamCMD, and copies them into
 your game folder.
@@ -14,7 +14,7 @@ No manual console commands, no hunting for depot IDs, no dragging files around.
 
 ## Download
 
-**➡ Get the latest `ModlistRescue.exe` from the [Releases page](../../releases/latest).**
+**➡ Get the latest `SSEGameVersionModifier.exe` from the [Releases page](../../releases/latest).**
 
 > **Heads up — SmartScreen / antivirus warning is expected.**
 > This is a free, unsigned tool that downloads official game files through Steam, so Windows
@@ -56,7 +56,7 @@ needs. If you're starting fresh, 1.5.97 is the safest bet.*
 
 1. Make sure Skyrim Special Edition is installed through Steam and you're logged in to the account that owns it.
 2. Close Skyrim.
-3. Run **ModlistRescue.exe**.
+3. Run **SSEGameVersionModifier.exe**.
 4. Pick the version you want and confirm.
 5. On the first run, type your Steam password (and Steam Guard code if asked) into SteamCMD when prompted.
 6. Wait for it to download and copy the files. Done.
@@ -75,6 +75,20 @@ files" in Steam will undo the change and restore the newest version.)
 - An internet connection (downloads several GB from Steam).
 
 SteamCMD is fetched automatically from Valve on first run — nothing extra to install.
+
+---
+
+## Building it yourself
+
+You don't need Visual Studio or the .NET SDK — it builds with the C# compiler already included
+in Windows.
+
+1. Clone or download this repo.
+2. Double-click **`build.bat`**.
+3. It produces **`SSEGameVersionModifier.exe`** in the same folder.
+
+(GitHub Actions does the same thing in the cloud for every release — see
+[`.github/workflows/release.yml`](.github/workflows/release.yml).)
 
 ---
 
