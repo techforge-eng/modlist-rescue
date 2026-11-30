@@ -1,4 +1,4 @@
-# Tech-Forge's Modlist Rescue
+# Tech-Forge's SSE Game Version Modifier (Previously Modlist Rescue)
 
 **One-click Skyrim Special Edition version downgrader / upgrader for modders.**
 
